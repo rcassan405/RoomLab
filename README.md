@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Deshacer hasta 60 cambios; plano de ejemplo.
+- Importación comprobando límites y colisiones.
+- Atajos R, Supr, Esc y Ctrl+Z; etiquetas en español.
