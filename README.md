@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Colocación automática sin solapamientos, inventario por tipo y CSV con dimensiones.
+
+## Versión 5
+
+Recorrido entre casillas libres mediante BFS, con plano gráfico y distancia aproximada.
+
+Biblioteca de hasta 12 espacios locales: Planos, muebles y escala. Carga y deshacer carga.
