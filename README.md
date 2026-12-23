@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Deshacer hasta 60 cambios; plano de ejemplo.
 - Importación comprobando límites y colisiones.
 - Atajos R, Supr, Esc y Ctrl+Z; etiquetas en español.
+
+## Novedades v3
+
+- Colores personalizables para cada mueble, conservados en el plano.
+- Escala en metros y superficie libre calculada.
+- Exportación de plano e isométrico como PNG.
+- Tema claro/oscuro independiente, con preferencia local.
