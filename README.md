@@ -28,3 +28,7 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Escala en metros y superficie libre calculada.
 - Exportación de plano e isométrico como PNG.
 - Tema claro/oscuro independiente, con preferencia local.
+
+## Versión 4
+
+Colocación automática sin solapamientos, inventario por tipo y CSV con dimensiones.
